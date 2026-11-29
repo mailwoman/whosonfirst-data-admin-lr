@@ -9,7 +9,19 @@
     "geom:bbox":"-9.43028,7.77944,-9.43028,7.77944",
     "geom:latitude":7.77944,
     "geom:longitude":-9.43028,
+    "gn:admin1_code":"20",
+    "gn:asciiname":"Zorzor",
+    "gn:country_code":"LR",
+    "gn:dem":461,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2272534,
+    "gn:latitude":7.77944,
+    "gn:longitude":-9.43028,
+    "gn:modification_date":"2023-12-21",
+    "gn:name":"Zorzor",
     "gn:population":8419,
+    "gn:timezone":"Africa/Monrovia",
     "iso:country":"LR",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1091693465 (Zorzor), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2272534: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2272534"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895036466,
-    "wof:lastmodified":1795735173,
+    "wof:lastmodified":1795932841,
     "wof:name":"Zorzor",
     "wof:parent_id":1091693465,
     "wof:placetype":"locality",

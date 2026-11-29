@@ -9,6 +9,18 @@
     "geom:bbox":"-10.08759,8.28497,-10.08759,8.28497",
     "geom:latitude":8.28497,
     "geom:longitude":-10.08759,
+    "gn:admin1_code":"20",
+    "gn:asciiname":"Kolahun",
+    "gn:country_code":"LR",
+    "gn:dem":478,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2275804,
+    "gn:latitude":8.28497,
+    "gn:longitude":-10.08759,
+    "gn:modification_date":"2014-09-08",
+    "gn:name":"Kolahun",
+    "gn:timezone":"Africa/Monrovia",
     "iso:country":"LR",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091693401 (Kolahun), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2275804: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2275804"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895036469,
-    "wof:lastmodified":1795735173,
+    "wof:lastmodified":1795932841,
     "wof:name":"Kolahun",
     "wof:parent_id":1091693401,
     "wof:placetype":"locality",

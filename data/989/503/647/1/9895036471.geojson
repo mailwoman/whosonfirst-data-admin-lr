@@ -9,6 +9,17 @@
     "geom:bbox":"-9.31641,5.96575,-9.31641,5.96575",
     "geom:latitude":5.96575,
     "geom:longitude":-9.31641,
+    "gn:asciiname":"Morweh",
+    "gn:country_code":"LR",
+    "gn:dem":149,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":7910820,
+    "gn:latitude":5.96575,
+    "gn:longitude":-9.31641,
+    "gn:modification_date":"2011-08-01",
+    "gn:name":"Morweh",
+    "gn:timezone":"Africa/Monrovia",
     "iso:country":"LR",
     "mailwoman:sources":[
         {
@@ -29,6 +40,11 @@
         {
             "citation":"The hierarchy of WOF county 1091694461 (Timbo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 7910820: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/7910820"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +71,7 @@
         }
     ],
     "wof:id":9895036471,
-    "wof:lastmodified":1795735173,
+    "wof:lastmodified":1795932841,
     "wof:name":"Morweh",
     "wof:parent_id":1091694461,
     "wof:placetype":"locality",
