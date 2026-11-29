@@ -9,6 +9,18 @@
     "geom:bbox":"-10.3365,6.26535,-10.3365,6.26535",
     "geom:latitude":6.26535,
     "geom:longitude":-10.3365,
+    "gn:admin1_code":"17",
+    "gn:asciiname":"Owensgrove",
+    "gn:country_code":"LR",
+    "gn:dem":7,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2274525,
+    "gn:latitude":6.26535,
+    "gn:longitude":-10.3365,
+    "gn:modification_date":"2014-09-08",
+    "gn:name":"Owensgrove",
+    "gn:timezone":"Africa/Monrovia",
     "iso:country":"LR",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091693839 (Firestone), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2274525: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2274525"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895036468,
-    "wof:lastmodified":1795735173,
+    "wof:lastmodified":1795932841,
     "wof:name":"Owensgrove",
     "wof:parent_id":1091693839,
     "wof:placetype":"locality",

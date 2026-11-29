@@ -9,6 +9,18 @@
     "geom:bbox":"-10.875,6.69516,-10.875,6.69516",
     "geom:latitude":6.69516,
     "geom:longitude":-10.875,
+    "gn:admin1_code":"15",
+    "gn:asciiname":"Klay",
+    "gn:country_code":"LR",
+    "gn:dem":38,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2275884,
+    "gn:latitude":6.69516,
+    "gn:longitude":-10.875,
+    "gn:modification_date":"2014-11-05",
+    "gn:name":"Klay",
+    "gn:timezone":"Africa/Monrovia",
     "iso:country":"LR",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091692345 (Klay), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2275884: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2275884"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895036470,
-    "wof:lastmodified":1795735173,
+    "wof:lastmodified":1795932841,
     "wof:name":"Klay",
     "wof:parent_id":1091692345,
     "wof:placetype":"locality",

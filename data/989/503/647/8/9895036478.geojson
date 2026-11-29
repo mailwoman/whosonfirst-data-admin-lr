@@ -9,6 +9,18 @@
     "geom:bbox":"-8.82277,4.99219,-8.82277,4.99219",
     "geom:latitude":4.99219,
     "geom:longitude":-8.82277,
+    "gn:admin1_code":"10",
+    "gn:asciiname":"Yapa",
+    "gn:country_code":"LR",
+    "gn:dem":80,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13425302,
+    "gn:latitude":4.99219,
+    "gn:longitude":-8.82277,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Yapa",
+    "gn:timezone":"Africa/Monrovia",
     "iso:country":"LR",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1091694661 (Dugbe River), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13425302: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13425302"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895036478,
-    "wof:lastmodified":1795735173,
+    "wof:lastmodified":1795932841,
     "wof:name":"Yapa",
     "wof:parent_id":1091694661,
     "wof:placetype":"locality",
